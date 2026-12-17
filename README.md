@@ -4,11 +4,6 @@ SPDX-FileCopyrightText: 2025 European Commission
 SPDX-License-Identifier: Apache-2.0
 -->
 
-
-> [!IMPORTANT]
-> The demo version is being updated.
-> We will continue to release updates on the demo versions for community testing. 
-
 ![Proof of age attestations for all Europeans - An age verification solution for EU citizens and residents](./docs/media/top-banner-av.png)
 
 <h1 align="center">
@@ -33,7 +28,7 @@ The Age Verification (AV) android app is part of the Age Verification Solution T
 
 This android app is forked from [EUDI Android Wallet reference application](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui), which is built based on the [Architecture Reference Framework](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/architecture-and-reference-framework-main.md) and aims to showcase a robust and interoperable platform for digital identification, authentication, and electronic signatures based on common standards across the European Union.
 
-The Age Verification (AV) Android Implementation is based on a modular architecture composed of business-agnostic, reusable components that will evolve in incremental steps and can be re-used across multiple projects.
+The implementation is based on a modular architecture composed of business-agnostic, reusable components that can be re-used across multiple projects.
 
 The AV Android is the application that allows users to:
 
@@ -104,8 +99,6 @@ The open-source blueprint gives you a working foundation, but it does not cover 
 
 A full description of each task is provided in the [Implementer Checklist](https://ageverification.dev/Getting%20started/app_implementers_tasks/).
 Note that this checklist covers technical tasks only. Legal compliance, governance agreements, issuer registration on the AV Trusted List, and enrolment method validation are equally important and must be addressed in parallel.
-
-Please note that this application is still under active development. It is regularly updated and new features and improvements are continuously being added.
 
 ## Code of Conduct
 
