@@ -4,11 +4,6 @@ SPDX-FileCopyrightText: 2025 European Commission
 SPDX-License-Identifier: Apache-2.0
 -->
 
-
-> [!IMPORTANT]
-> The demo version is being updated.
-> We will continue to release updates on the demo versions for community testing. 
-
 ![Proof of age attestations for all Europeans - An age verification solution for EU citizens and residents](./docs/media/top-banner-av.png)
 
 <h1 align="center">
